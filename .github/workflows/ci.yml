@@ -26,4 +26,4 @@ jobs:
       - name: Generate features and train/register models
         run: python -m src.pipeline
       - name: Run API tests
-        run: pytest -q
+        run: python -m pytest -v
