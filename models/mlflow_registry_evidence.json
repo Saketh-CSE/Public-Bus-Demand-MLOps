@@ -1,0 +1,17 @@
+{
+  "registry_name": "BusPassengerDemand",
+  "registered_models": {
+    "V1": {
+      "algorithm": "DecisionTreeRegressor",
+      "dataset_version": "v1",
+      "registry_version": "5",
+      "run_id": "9b452cafe94147efbfb7cb8345dbfd00"
+    },
+    "V2": {
+      "algorithm": "RandomForestRegressor",
+      "dataset_version": "v2",
+      "registry_version": "6",
+      "run_id": "f021ca384e1e4357a25a4ed41dd103bd"
+    }
+  }
+}

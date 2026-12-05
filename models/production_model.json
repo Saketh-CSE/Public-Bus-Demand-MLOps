@@ -1,0 +1,9 @@
+{
+  "selected_model": "V2",
+  "algorithm": "RandomForestRegressor",
+  "dataset_version": "v2",
+  "validation_mae": 8.163223684210527,
+  "registry_name": "BusPassengerDemand",
+  "registry_version": "6",
+  "run_id": "f021ca384e1e4357a25a4ed41dd103bd"
+}

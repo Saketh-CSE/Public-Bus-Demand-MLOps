@@ -1,0 +1,6 @@
+file,rows,description
+bus_demand_v1.csv,300,Routine travel dataset V1
+bus_demand_v2.csv,420,V1 plus 120 festival records
+heldout_evaluation.csv,40,20 routine + 20 festival held-out records
+v1_training_records.csv,280,V1 training records; held-out rows excluded
+v2_training_records.csv,380,V2 training records; held-out rows excluded

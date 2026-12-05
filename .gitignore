@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+mlruns/
+.prefect/
+.runtime/
+mlflow.db
+mlartifacts/
+*.db-wal
+*.db-shm
+output/pdf/report-page-*.png
