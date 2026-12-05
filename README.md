@@ -74,7 +74,7 @@ Measured on the supplied common 40-row held-out set:
 | V1 Decision Tree | 11.517857 | 26.650000 | 33.805325 | -0.148127 | 9.400000 | 43.900000 |
 | V2 Random Forest | 8.163224 | 10.105125 | 12.928884 | 0.832065 | 6.405750 | 13.804500 |
 
-V2 was selected using its lower validation MAE and saved as the production model. The latest complete Prefect run registered both models; their exact registry versions and run IDs are stored in `models/mlflow_registry_evidence.json`. Previous MLflow versions are retained in the local registry. The flow completed all five tasks and pytest passed 12 tests. GitHub Actions has not run for this revision; verify the remote Actions result after pushing.
+V2 was selected using its lower validation MAE and saved as the production model. The latest complete Prefect run registered both models; their exact registry versions and run IDs are stored in `models/mlflow_registry_evidence.json`. Previous MLflow versions are retained in the local registry. The flow completed all five tasks and pytest passed 12 tests. GitHub Actions run 2 passed on commit `260ac208ae11a1efaf4c8395aa89f11cc0fdad47`: https://github.com/Saketh-CSE/Public-Bus-Demand-MLOps/actions/runs/47481363550. Run 1 exposed the bare-`pytest` import-path issue, fixed by invoking `python -m pytest -v`.
 
 ## Prefect workflow
 

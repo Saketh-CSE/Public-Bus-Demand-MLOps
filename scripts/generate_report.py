@@ -152,7 +152,7 @@ def build_report() -> Path:
         para("Automated tests", h2),
         para("python -m pytest -v completed with 12 passed and 0 failed. Coverage includes API health, routine and festival prediction, validation errors, dataset integrity, feature reuse, and missing-value preprocessing.", body),
         para("GitHub Actions status", h2),
-        para("The workflow YAML parses and defines a Python 3.11 job that installs requirements, runs the Prefect pipeline, and runs pytest on pushes and pull requests to main. No remote Actions run has been observed. The workspace is not inside a Git checkout, no Git remote is configured, and the gh command is unavailable; therefore commit, push, repository URL, and green Actions run remain blocked and are not claimed.", body),
+        para("GitHub Actions run 2 passed on commit 260ac208ae11a1efaf4c8395aa89f11cc0fdad47. The job installed dependencies, completed Prefect training/registration, and passed python -m pytest -v. Run 1 failed during test collection because bare pytest omitted the checkout root from Python's import path; changing the workflow to python -m pytest -v fixed it. Run 2 details: https://github.com/Saketh-CSE/Public-Bus-Demand-MLOps/actions/runs/47481363550. The GitHub CLI is not installed, but the push used the configured Git Credential Manager.", body),
         para("Generated project artifacts", h1),
         Table([
             ["Artifact", "Project-relative location"],
@@ -167,7 +167,7 @@ def build_report() -> Path:
             ["Isolated Prefect run state", ".runtime/prefect-final/"],
         ], colWidths=[2.35 * inch, 4.1 * inch], style=table_style),
         Spacer(1, 8),
-        para("Report generated from the measured comparison CSV, production configuration, successful Prefect task logs, MLflow registry query, FastAPI responses, and pytest output. The GitHub remote workflow remains the only external submission verification outstanding.", small),
+        para("Report generated from the measured comparison CSV, production configuration, successful Prefect task logs, MLflow registry query, FastAPI responses, pytest output, and the successful GitHub Actions run 2 on commit 260ac208ae11a1efaf4c8395aa89f11cc0fdad47.", small),
     ]
     doc.build(story)
     return OUTPUT
